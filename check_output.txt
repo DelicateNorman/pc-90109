@@ -1,0 +1,5 @@
+Covered u=[1/128,1], a=[0,1], b=[0,1] and u=[1/4,1], a=[-1,0], b=[0,1].
+Boxes: 52 Bernstein controls: 6500
+Relative gap off the symmetric subspace after subtracting contraction squares >= 1/17179869184
+Remaining u <= 1/128: analytic proof required.
+PASS: three-basis polynomial certificate
